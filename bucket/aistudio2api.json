@@ -1,13 +1,13 @@
 {
-    "version": "0.3.19",
+    "version": "0.4.0",
     "description": "将AI Studio Playground和Build反代成API | AI Studio to OpenAI, Anthropic & Gemini Compatible API",
     "homepage": "https://github.com/Mag1cFall/AIStudio2API",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Mag1cFall/AIStudio2API/releases/download/v0.3.19/aistudio2api-v0.3.19-windows-amd64.zip",
-            "hash": "16daa85a47ab976bb789908789159298a6025dfe402f57281bd6d17fb3a0fb41",
-            "extract_dir": "aistudio2api-v0.3.19-windows-amd64"
+            "url": "https://github.com/Mag1cFall/AIStudio2API/releases/download/v0.4.0/aistudio2api-v0.4.0-windows-amd64.zip",
+            "hash": "92503e9e888f8d0ac578f295259f81135a5e124319db426192085fe048dc85d3",
+            "extract_dir": "aistudio2api-v0.4.0-windows-amd64"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\.env\") -and !(Test-Path \"$dir\\.env\")) { New-Item \"$dir\\.env\" -ItemType File -Force | Out-Null }",
