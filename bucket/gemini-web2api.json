@@ -1,13 +1,13 @@
 {
-    "version": "0.2.3",
+    "version": "0.2.4",
     "description": "将 Google Gemini Web 转换为 OpenAI、Claude 和 Gemini 兼容 API",
     "homepage": "https://github.com/Mag1cFall/Gemini-Web2API",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Mag1cFall/Gemini-Web2API/releases/download/v0.2.3/gemini-web2api-v0.2.3-windows-amd64.zip",
-            "hash": "d6e3593b6f052bd5918f2b1ebbb64ed9e65ef63100c8965848c799f6f143b0af",
-            "extract_dir": "gemini-web2api-v0.2.3-windows-amd64"
+            "url": "https://github.com/Mag1cFall/Gemini-Web2API/releases/download/v0.2.4/gemini-web2api-v0.2.4-windows-amd64.zip",
+            "hash": "8c302ac9d5c2a2be7b760a9a1f10ccf8761eeb624aa67734266f90ff088a3191",
+            "extract_dir": "gemini-web2api-v0.2.4-windows-amd64"
         }
     },
     "pre_install": "if (!(Test-Path \"$persist_dir\\.env\") -and !(Test-Path \"$dir\\.env\")) { New-Item \"$dir\\.env\" -ItemType File -Force | Out-Null }",
