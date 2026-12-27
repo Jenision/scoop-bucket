@@ -1,0 +1,36 @@
+{
+    "version": "3.0.1",
+    "description": "Xbox Download Assistant (Xbox下载助手) — Supports download acceleration for Xbox, Microsoft Store, PlayStation, Nintendo Switch, EA App, Battle.net, Epic Games, Ubisoft Connect, Riot Games, and Rockstar Games, and fixes access issues for Steam Store & Community and GitHub.",
+    "homepage": "https://github.com/skydevil88/XboxDownload",
+    "license": "Freeware",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.1/XboxDownload-windows-x64.zip",
+            "hash": "fe40b58406fdd75d4b070948c8f5c2338c2c88f99ed69c5ae2fb9fcbb46e6b0c",
+            "extract_dir": "XboxDownload-windows-x64"
+        },
+        "arm64": {
+            "url": "https://github.com/skydevil88/XboxDownload/releases/download/v3.0.1/XboxDownload-windows-arm64.zip",
+            "hash": "e7de1edd05436123fdf59a2d8d9f5c8a3712295c8cedb8b47dfb8a23a152e6f2",
+            "extract_dir": "XboxDownload-windows-arm64"
+        }
+    },
+    "bin": "XboxDownload.exe",
+    "shortcuts": [
+        [
+            "XboxDownload.exe",
+            "XboxDownload"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/skydevil88/XboxDownload/releases/download/v$version/XboxDownload-windows-x64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/skydevil88/XboxDownload/releases/download/v$version/XboxDownload-windows-arm64.zip"
+            }
+        }
+    }
+}
