@@ -1,0 +1,16 @@
+name: 新增应用 / 改进建议
+description: 请求收录新软件或改进现有 Manifest
+labels: ["enhancement"]
+body:
+  - type: input
+    id: app
+    attributes:
+      label: 应用名称与官方链接
+      placeholder: 应用名 + GitHub / 官网链接
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 补充说明
+      description: 简述软件用途或希望改进的配置项
