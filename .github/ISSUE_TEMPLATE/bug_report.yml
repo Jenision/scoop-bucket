@@ -1,0 +1,29 @@
+name: Manifest 问题反馈
+description: 反馈软件安装失败、更新失效或校验错误
+labels: ["bug"]
+body:
+  - type: input
+    id: manifest
+    attributes:
+      label: Manifest 名称
+      placeholder: 例如 xxx
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: 问题类型
+      options:
+        - 安装 / 更新失败
+        - Hash 校验失败
+        - 版本未自动更新
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 终端报错输出
+      render: powershell
+    validations:
+      required: true
