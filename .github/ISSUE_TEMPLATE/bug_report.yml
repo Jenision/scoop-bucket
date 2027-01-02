@@ -1,5 +1,5 @@
 name: Manifest 问题反馈
-description: 反馈软件安装失败、更新失效或校验错误
+description: 反馈软件安装/更新失败或配置问题（Hash 校验失败请使用专门的 Hash 校验错误模板）
 labels: ["bug"]
 body:
   - type: input
@@ -15,8 +15,8 @@ body:
       label: 问题类型
       options:
         - 安装 / 更新失败
-        - Hash 校验失败
         - 版本未自动更新
+        - 持久化 / 启动异常
         - 其他
     validations:
       required: true

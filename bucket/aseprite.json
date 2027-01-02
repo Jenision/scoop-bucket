@@ -17,6 +17,7 @@
         }
     },
     "pre_install": [
+        "$ProgressPreference = 'SilentlyContinue'",
         "Remove-Item \"$dir\\placeholder.txt\" -Force -ErrorAction SilentlyContinue",
         "$repo = 'Jenision/aseprite-build'",
         "$tag = \"v$version\"",
@@ -49,7 +50,7 @@
         "    if (-not $asset) { throw \"No Aseprite Windows x64 zip asset found in $repo release $($rel.tag_name).\" }",
         "    $zipPath = Join-Path \"$dir\" $asset.name",
         "    $dlHeaders = @{ 'Authorization' = \"Bearer $token\"; 'User-Agent' = 'scoop-aseprite'; 'Accept' = 'application/octet-stream' }",
-        "    Invoke-WebRequest -Uri $asset.url -Headers $dlHeaders -OutFile $zipPath",
+        "    Invoke-WebRequest -Uri $asset.url -Headers $dlHeaders -OutFile $zipPath -UseBasicParsing",
         "    $downloaded = Get-Item $zipPath",
         "}",
         "if (-not $downloaded) { throw \"Aseprite archive was not downloaded into $dir.\" }",
@@ -58,7 +59,7 @@
         "$stringsDir = Join-Path \"$dir\" 'data\\strings'",
         "if (Test-Path $stringsDir) {",
         "    try {",
-        "        Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/aseprite/strings/main/zh_Hans.ini' -OutFile (Join-Path $stringsDir 'zh_Hans.ini')",
+        "        Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/aseprite/strings/main/zh_Hans.ini' -OutFile (Join-Path $stringsDir 'zh_Hans.ini') -UseBasicParsing",
         "    } catch {",
         "        Write-Host \"Warning: Failed to download Simplified Chinese translation: $($_.Exception.Message)\" -ForegroundColor Yellow",
         "    }",

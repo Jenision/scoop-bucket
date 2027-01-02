@@ -21,7 +21,7 @@ scoop install addons/<manifest>
 | --- | --- | --- |
 | `animeko` | 集找番、追番、看番的一站式弹幕追番平台 | <https://animeko.org> |
 | `aseprite` | 像素画与精灵动画编辑器（个人私有仓库构建版） | <https://www.aseprite.org/> |
-| `kazumi` | 基于自定义规则的番剧采集 APP，支持流媒体在线观看、弹幕与实时超分辨率 | <https://github.com/Predidit/Kazumi> |
+| `kazumi` | 基于自定义规则的番剧采集 APP，支持流媒体在线观看、弹幕与实时超分辨率 | <https://kazumi.app> |
 | `nsgmanager` | FFHOME Nintendo Switch Game Manager，Switch 游戏文件整理工具 | <https://github.com/ffhome/NSGManager> |
 | `steamcloudfilemanager` | 跨平台 Steam 云存档管理工具，支持查看、下载、上传和删除云存档 | <https://github.com/Fldicoahkiin/SteamCloudFileManager> |
 | `xboxdownload` | Xbox 下载助手，支持多平台游戏下载加速及 Steam / GitHub 访问修复 | <https://github.com/skydevil88/XboxDownload> |

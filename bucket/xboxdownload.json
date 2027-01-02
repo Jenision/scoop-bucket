@@ -22,6 +22,10 @@
             "XboxDownload"
         ]
     ],
+    "persist": [
+        "Resource",
+        "Upload"
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {

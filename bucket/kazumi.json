@@ -1,7 +1,7 @@
 {
     "version": "2.5.2",
     "description": "基于自定义规则的番剧采集APP，支持流媒体在线观看，支持弹幕，支持实时超分辨率。",
-    "homepage": "https://github.com/Predidit/Kazumi",
+    "homepage": "https://kazumi.app",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
@@ -16,7 +16,9 @@
             "Kazumi"
         ]
     ],
-    "checkver": "github",
+    "checkver": {
+        "github": "https://github.com/Predidit/Kazumi"
+    },
     "autoupdate": {
         "architecture": {
             "64bit": {

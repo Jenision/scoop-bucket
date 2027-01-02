@@ -21,7 +21,7 @@ scoop install addons/<manifest>
 | --- | --- | --- |
 | `animeko` | All-in-one anime tracking and streaming platform with danmaku support | <https://animeko.org> |
 | `aseprite` | Animated sprite editor & pixel art tool (personal private build) | <https://www.aseprite.org/> |
-| `kazumi` | Rule-based anime streaming app with danmaku and real-time super-resolution | <https://github.com/Predidit/Kazumi> |
+| `kazumi` | Rule-based anime streaming app with danmaku and real-time super-resolution | <https://kazumi.app> |
 | `nsgmanager` | FFHOME Nintendo Switch Game Manager for organizing Switch game files | <https://github.com/ffhome/NSGManager> |
 | `steamcloudfilemanager` | Cross-platform GUI for managing Steam Cloud saves | <https://github.com/Fldicoahkiin/SteamCloudFileManager> |
 | `xboxdownload` | Xbox Download Assistant with multi-platform download acceleration and Steam/GitHub access fixes | <https://github.com/skydevil88/XboxDownload> |

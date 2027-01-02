@@ -10,12 +10,19 @@
         }
     },
     "extract_dir": "NSGManager_x64",
+    "pre_install": "if (!(Test-Path \"$persist_dir\\NSGManager.ini\") -and !(Test-Path \"$dir\\NSGManager.ini\")) { New-Item \"$dir\\NSGManager.ini\" -ItemType File | Out-Null }",
     "bin": "NSGManager.exe",
     "shortcuts": [
         [
             "NSGManager.exe",
             "NSGManager"
         ]
+    ],
+    "persist": [
+        "config",
+        "gamepics",
+        "romdata_cache",
+        "NSGManager.ini"
     ],
     "checkver": {
         "github": "https://api.github.com/repos/ffhome/NSGManager/releases/tags/NSGManager",
