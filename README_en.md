@@ -26,6 +26,8 @@ scoop install addons/<manifest>
 | `steamcloudfilemanager` | Cross-platform GUI for managing Steam Cloud saves | <https://github.com/Fldicoahkiin/SteamCloudFileManager> |
 | `xboxdownload` | Xbox Download Assistant with multi-platform download acceleration and Steam/GitHub access fixes | <https://github.com/skydevil88/XboxDownload> |
 
+> Note: `aseprite` downloads a personal build from the private repository `Jenision/aseprite-build` and is only usable with GitHub access to that repository (via an authenticated `gh` CLI, `SCOOP_GITHUB_TOKEN` / `GITHUB_TOKEN`, or Git Credential Manager).
+
 ## Contributing
 
 To add or update a manifest, copy `bucket/app-name.json.template` to `bucket/<app-name>.json` and follow the [Scoop App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests) guidelines.

@@ -26,6 +26,8 @@ scoop install addons/<manifest>
 | `steamcloudfilemanager` | 跨平台 Steam 云存档管理工具，支持查看、下载、上传和删除云存档 | <https://github.com/Fldicoahkiin/SteamCloudFileManager> |
 | `xboxdownload` | Xbox 下载助手，支持多平台游戏下载加速及 Steam / GitHub 访问修复 | <https://github.com/skydevil88/XboxDownload> |
 
+> 注：`aseprite` 从私有仓库 `Jenision/aseprite-build` 拉取个人构建版本，仅限拥有该仓库访问权限的用户安装（需已登录 `gh` CLI、配置 `SCOOP_GITHUB_TOKEN` / `GITHUB_TOKEN` 环境变量或 Git Credential Manager）。
+
 ## 贡献指南
 
 如需新增或更新 manifest，请复制 `bucket/app-name.json.template` 为 `bucket/<app-name>.json`，并参考 [Scoop App Manifests](https://github.com/ScoopInstaller/Scoop/wiki/App-Manifests) 规范编写。

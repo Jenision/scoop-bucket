@@ -18,7 +18,8 @@
         ]
     ],
     "checkver": {
-        "url": "https://api.github.com/repos/ffhome/NSGManager/releases/tags/NSGManager",
+        "github": "https://api.github.com/repos/ffhome/NSGManager/releases/tags/NSGManager",
+        "jsonpath": "$.assets[*].name",
         "regex": "NSGManager_x64_([\\d.]+(?:ff)?)\\.zip"
     },
     "autoupdate": {
